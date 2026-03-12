@@ -5,25 +5,6 @@
 # <xbar.desc>Shows your Claude.ai message usage in the menu bar</xbar.desc>
 # <xbar.refreshOnOpen>true</xbar.refreshOnOpen>
 
-# ─────────────────────────────────────────
-# SETUP (one-time):
-#
-# 1. Install SwiftBar: https://swiftbar.app
-#    or: brew install swiftbar
-#
-# 2. Get your session key from claude.ai:
-#    - Open claude.ai in Chrome
-#    - DevTools → Application → Cookies → claude.ai
-#    - Copy the value of the cookie named "sessionKey"
-#    - Paste it below as SESSION_KEY
-#
-# 3. Make executable and place in SwiftBar plugin folder:
-#    chmod +x claude_usage.5m.py
-#    mv claude_usage.5m.py ~/Library/Application\ Support/SwiftBar/Plugins/
-#
-#    The "5m" refreshes every 5 minutes. Change to "1m" for every minute.
-# ─────────────────────────────────────────
-
 SESSION_KEY = "ENTER_SESSION_KEY_HERE"
 import json
 import sys
